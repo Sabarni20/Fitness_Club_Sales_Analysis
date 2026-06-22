@@ -56,3 +56,5 @@ The raw dataset contains realistic data anomalies handled step-by-step in the no
 ├── Fitness_Club_Sales_Data.csv   # Raw transactional dataset
 ├── Fitness_Club_Sales_Analysis.ipynb # Jupyter Notebook containing EDA and plots
 └── README.md                     # Project documentation
+
+<img width="1599" height="899" alt="IMG-20260622-WA0000" src="https://github.com/user-attachments/assets/6b45427d-873a-4847-a28f-41263eb87eec" />
