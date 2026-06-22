@@ -51,10 +51,12 @@ The raw dataset contains realistic data anomalies handled step-by-step in the no
 2.  **Imputation/Removal:** Dropped 12 rows containing missing values in the critical `Amount` column to protect data integrity.
 3.  **Data Type Conversion:** Standardized transaction `Amount` from floats into clean, memory-efficient integers.
 
+<img width="1599" height="899" alt="IMG-20260622-WA0000" src="https://github.com/user-attachments/assets/ab9c658c-1c39-4174-a9a9-148802e3e551" />
+
+
 ## 📁 Project Structure
 ```text
 ├── Fitness_Club_Sales_Data.csv   # Raw transactional dataset
 ├── Fitness_Club_Sales_Analysis.ipynb # Jupyter Notebook containing EDA and plots
 └── README.md                     # Project documentation
 
-<img width="1599" height="899" alt="IMG-20260622-WA0000" src="https://github.com/user-attachments/assets/6b45427d-873a-4847-a28f-41263eb87eec" />
